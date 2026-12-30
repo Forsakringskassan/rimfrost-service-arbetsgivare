@@ -2,6 +2,15 @@
 
 Changelog of rimfrost-service-arbetsgivare.
 
+## 1.2.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([a8a64](https://github.com/Forsakringskassan/rimfrost-service-arbetsgivare/commit/a8a64bd4a61224e) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([f59ef](https://github.com/Forsakringskassan/rimfrost-service-arbetsgivare/commit/f59efabd0bb900b) renovate[bot])  
 ## 1.1.4 (2026-11-27)
 
 ### Bug Fixes
